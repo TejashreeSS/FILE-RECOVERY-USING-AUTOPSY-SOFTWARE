@@ -1,5 +1,6 @@
 # FILE-RECOVERY-USING-AUTOPSY-SOFTWARE
-
+# NAME: TEJASHREE SS
+# REG NO: 212224100058
 ## AIM
 To use **Autopsy Digital Forensics Tool** to retrieve deleted files from a disk image.
 
@@ -72,6 +73,14 @@ Navigate to the "Deleted Files" section in Autopsy and examine or recover the de
 
 ## OUTPUT:
 Recovered Deleted File List and Details
+
+<img width="1677" height="998" alt="image" src="https://github.com/user-attachments/assets/c41ccc8f-f7a9-455b-8acc-6684fe644673" />
+
+<img width="947" height="646" alt="image" src="https://github.com/user-attachments/assets/462527da-9d9b-4f75-b361-a661e954e3cd" />
+
+
+<img width="1677" height="998" alt="image" src="https://github.com/user-attachments/assets/9a9f6728-d656-4435-af90-0e494e0f7f95" />
+
 
 ## RESULT:
 Deleted files were successfully retrieved and analyzed using Autopsy.
